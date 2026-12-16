@@ -21,9 +21,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git diff --quiet -- asset/activity.svg && exit 0
+          git diff --quiet -- asset/github-stats.svg && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add asset/activity.svg
+          git add asset/github-stats.svg
           git commit -m "Refresh contribution calendar"
           git push "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" HEAD:main

@@ -36,7 +36,7 @@
 
 ## 📊 GitHub activity
 
-[![GitHub stats, most used languages by code size, and 26 weeks of contributions](asset/activity.svg)](https://github.com/SpyHolder?tab=overview)
+[![GitHub stats, most used languages by code size, and 26 weeks of contributions](asset/github-stats.svg)](https://github.com/SpyHolder?tab=overview)
 
 <p align="center">☕ &nbsp; Former barista, still a coffee person.</p>
 

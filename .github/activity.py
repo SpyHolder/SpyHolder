@@ -129,4 +129,4 @@ for week, count in enumerate(weekly):
     color = "#ffbd91" if count and count == max(weekly) else "#78d7cc" if count else "#514265"
     svg.append(f'<rect x="{88+week*29}" y="{551-height}" width="24" height="{height}" rx="2" fill="{color}"/>')
 svg.append('</g></svg>')
-Path("asset/activity.svg").write_text("\n".join(svg)+"\n", encoding="utf8")
+Path("asset/github-stats.svg").write_text("\n".join(svg)+"\n", encoding="utf8")
