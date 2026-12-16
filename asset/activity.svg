@@ -1,21 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 472" width="860" height="472">
-<rect width="860" height="472" rx="18" fill="#191631"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 574" width="860" height="574">
+<title>SpyHolder’s GitHub activity and public repository languages</title>
 <g font-family="Arial, sans-serif" fill="#d1c4e9" font-size="17">
-<text x="30" y="34" font-weight="bold" fill="#fff1d5">Contribution overview</text>
-<text x="830" y="34" text-anchor="end">21 Jun 2026 – 16 Dec 2026</text>
-<rect x="27" y="51" width="194" height="82" rx="10" fill="#302750"/>
-<text x="42" y="89" font-size="32" font-weight="bold" fill="#ffd08f">180</text>
-<text x="42" y="116" font-size="16">Contributions</text>
-<rect x="231" y="51" width="194" height="82" rx="10" fill="#302750"/>
-<text x="246" y="89" font-size="32" font-weight="bold" fill="#ffd08f">39</text>
-<text x="246" y="116" font-size="16">Active days</text>
-<rect x="435" y="51" width="194" height="82" rx="10" fill="#302750"/>
-<text x="450" y="89" font-size="32" font-weight="bold" fill="#ffd08f">5</text>
-<text x="450" y="116" font-size="16">Longest streak (days)</text>
-<rect x="639" y="51" width="194" height="82" rx="10" fill="#302750"/>
-<text x="654" y="89" font-size="32" font-weight="bold" fill="#ffd08f">70</text>
-<text x="654" y="116" font-size="16">Best week (total)</text>
-<g transform="translate(0 82)">
+<g fill="#191631" stroke="#514265" stroke-width="1.5">
+<rect x="1" y="1" width="426" height="220" rx="16"/>
+<rect x="439" y="1" width="420" height="220" rx="16"/>
+<rect x="1" y="233" width="858" height="340" rx="16"/></g>
+<g font-size="21" font-weight="bold" fill="#ffd08f">
+<text x="23" y="36">Ikhsan’s GitHub Stats</text>
+<text x="461" y="36">Most Used Languages</text></g>
+<text x="23" y="60" font-size="14">21 Jun 2026 – 16 Dec 2026</text>
+<text x="461" y="60" font-size="14">By code size · Public repositories excluding forks</text>
+<path transform="translate(23 79)" d="M2 9H16M6 5H12V13H6Z" fill="none" stroke="#bd96ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="52" y="94" fill="#eee7ff">Contributions</text>
+<text x="247" y="94" text-anchor="end" font-weight="bold" fill="#77dfcc">181</text>
+<path transform="translate(23 112)" d="M2 4H16V16H2ZM2 8H16M6 2V6M12 2V6" fill="none" stroke="#bd96ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="52" y="127" fill="#eee7ff">Active days</text>
+<text x="247" y="127" text-anchor="end" font-weight="bold" fill="#77dfcc">39</text>
+<path transform="translate(23 145)" d="M10 1L3 10H8L7 17L15 7H10Z" fill="none" stroke="#bd96ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="52" y="160" fill="#eee7ff">Longest streak</text>
+<text x="247" y="160" text-anchor="end" font-weight="bold" fill="#77dfcc">5d</text>
+<path transform="translate(23 178)" d="M3 16V10M9 16V3M15 16V7" fill="none" stroke="#bd96ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="52" y="193" fill="#eee7ff">Best week</text>
+<text x="247" y="193" text-anchor="end" font-weight="bold" fill="#77dfcc">70</text>
+<circle cx="342" cy="136" r="51" fill="none" stroke="#393055" stroke-width="8"/>
+<circle cx="342" cy="136" r="51" fill="none" stroke="#77dfcc" stroke-width="8" transform="rotate(-90 342 136)" stroke-dasharray="69.817 320.442"/>
+<text x="342" y="136" text-anchor="middle" font-size="25" font-weight="bold" fill="#77dfcc">22%</text>
+<text x="342" y="155" text-anchor="middle" font-size="13">days active</text>
+<rect x="462.00" y="80" width="72.29" height="12" fill="#77dfcc"/>
+<circle cx="468" cy="121" r="6" fill="#77dfcc"/>
+<text x="481" y="126" font-size="15" fill="#eee7ff">CSS</text>
+<text x="637" y="126" font-size="15" text-anchor="end" fill="#77dfcc">19.3%</text>
+<rect x="534.29" y="80" width="67.36" height="12" fill="#ff997f"/>
+<circle cx="468" cy="155" r="6" fill="#ff997f"/>
+<text x="481" y="160" font-size="15" fill="#eee7ff">Blade</text>
+<text x="637" y="160" font-size="15" text-anchor="end" fill="#ff997f">18.0%</text>
+<rect x="601.64" y="80" width="66.64" height="12" fill="#bd96ff"/>
+<circle cx="468" cy="189" r="6" fill="#bd96ff"/>
+<text x="481" y="194" font-size="15" fill="#eee7ff">PHP</text>
+<text x="637" y="194" font-size="15" text-anchor="end" fill="#bd96ff">17.8%</text>
+<rect x="668.29" y="80" width="38.19" height="12" fill="#ffd08f"/>
+<circle cx="666" cy="121" r="6" fill="#ffd08f"/>
+<text x="679" y="126" font-size="15" fill="#eee7ff">Python</text>
+<text x="835" y="126" font-size="15" text-anchor="end" fill="#ffd08f">10.2%</text>
+<rect x="706.48" y="80" width="32.97" height="12" fill="#81acff"/>
+<circle cx="666" cy="155" r="6" fill="#81acff"/>
+<text x="679" y="160" font-size="15" fill="#eee7ff">JavaScript</text>
+<text x="835" y="160" font-size="15" text-anchor="end" fill="#81acff">8.8%</text>
+<rect x="739.45" y="80" width="96.55" height="12" fill="#b6accf"/>
+<circle cx="666" cy="189" r="6" fill="#b6accf"/>
+<text x="679" y="194" font-size="15" fill="#eee7ff">Other</text>
+<text x="835" y="194" font-size="15" text-anchor="end" fill="#b6accf">25.8%</text>
+<g transform="translate(0 184)">
 <text x="29" y="125">Mon</text>
 <text x="29" y="177">Wed</text>
 <text x="29" y="229">Fri</text>
@@ -211,30 +246,30 @@
 <rect x="717" y="273" width="21" height="17" rx="3" fill="#f3918e"/>
 <rect x="744" y="273" width="21" height="17" rx="3" fill="#ffd08f"/>
 <text x="780" y="289">More</text></g>
-<rect x="88" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="117" y="446" width="24" height="3" rx="2" fill="#78d7cc"/>
-<rect x="146" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="175" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="204" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="233" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="262" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="291" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="320" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="349" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="378" y="442" width="24" height="7" rx="2" fill="#78d7cc"/>
-<rect x="407" y="447" width="24" height="2" rx="2" fill="#514265"/>
-<rect x="436" y="447" width="24" height="2" rx="2" fill="#78d7cc"/>
-<rect x="465" y="443" width="24" height="6" rx="2" fill="#78d7cc"/>
-<rect x="494" y="446" width="24" height="3" rx="2" fill="#78d7cc"/>
-<rect x="523" y="446" width="24" height="3" rx="2" fill="#78d7cc"/>
-<rect x="552" y="441" width="24" height="8" rx="2" fill="#78d7cc"/>
-<rect x="581" y="447" width="24" height="2" rx="2" fill="#78d7cc"/>
-<rect x="610" y="444" width="24" height="5" rx="2" fill="#78d7cc"/>
-<rect x="639" y="447" width="24" height="2" rx="2" fill="#78d7cc"/>
-<rect x="668" y="422" width="24" height="27" rx="2" fill="#78d7cc"/>
-<rect x="697" y="437" width="24" height="12" rx="2" fill="#78d7cc"/>
-<rect x="726" y="447" width="24" height="2" rx="2" fill="#78d7cc"/>
-<rect x="755" y="381" width="24" height="68" rx="2" fill="#ffbd91"/>
-<rect x="784" y="431" width="24" height="18" rx="2" fill="#78d7cc"/>
-<rect x="813" y="440" width="24" height="9" rx="2" fill="#78d7cc"/>
+<rect x="88" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="117" y="548" width="24" height="3" rx="2" fill="#78d7cc"/>
+<rect x="146" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="175" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="204" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="233" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="262" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="291" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="320" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="349" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="378" y="544" width="24" height="7" rx="2" fill="#78d7cc"/>
+<rect x="407" y="549" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="436" y="549" width="24" height="2" rx="2" fill="#78d7cc"/>
+<rect x="465" y="545" width="24" height="6" rx="2" fill="#78d7cc"/>
+<rect x="494" y="548" width="24" height="3" rx="2" fill="#78d7cc"/>
+<rect x="523" y="548" width="24" height="3" rx="2" fill="#78d7cc"/>
+<rect x="552" y="543" width="24" height="8" rx="2" fill="#78d7cc"/>
+<rect x="581" y="549" width="24" height="2" rx="2" fill="#78d7cc"/>
+<rect x="610" y="546" width="24" height="5" rx="2" fill="#78d7cc"/>
+<rect x="639" y="549" width="24" height="2" rx="2" fill="#78d7cc"/>
+<rect x="668" y="524" width="24" height="27" rx="2" fill="#78d7cc"/>
+<rect x="697" y="539" width="24" height="12" rx="2" fill="#78d7cc"/>
+<rect x="726" y="549" width="24" height="2" rx="2" fill="#78d7cc"/>
+<rect x="755" y="483" width="24" height="68" rx="2" fill="#ffbd91"/>
+<rect x="784" y="533" width="24" height="18" rx="2" fill="#78d7cc"/>
+<rect x="813" y="541" width="24" height="10" rx="2" fill="#78d7cc"/>
 </g></svg>
