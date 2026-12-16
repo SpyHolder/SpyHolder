@@ -1,8 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 308" width="860" height="308">
-<rect width="860" height="308" rx="18" fill="#191631"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 472" width="860" height="472">
+<rect width="860" height="472" rx="18" fill="#191631"/>
 <g font-family="Arial, sans-serif" fill="#d1c4e9" font-size="17">
-<text x="30" y="39" font-size="21" font-weight="bold" fill="#ffd08f">39 active days</text>
-<text x="830" y="39" text-anchor="end">21 Jun 2026 – 16 Dec 2026</text>
+<text x="30" y="34" font-weight="bold" fill="#fff1d5">Contribution overview</text>
+<text x="830" y="34" text-anchor="end">21 Jun 2026 – 16 Dec 2026</text>
+<rect x="27" y="51" width="194" height="82" rx="10" fill="#302750"/>
+<text x="42" y="89" font-size="32" font-weight="bold" fill="#ffd08f">180</text>
+<text x="42" y="116" font-size="16">Contributions</text>
+<rect x="231" y="51" width="194" height="82" rx="10" fill="#302750"/>
+<text x="246" y="89" font-size="32" font-weight="bold" fill="#ffd08f">39</text>
+<text x="246" y="116" font-size="16">Active days</text>
+<rect x="435" y="51" width="194" height="82" rx="10" fill="#302750"/>
+<text x="450" y="89" font-size="32" font-weight="bold" fill="#ffd08f">5</text>
+<text x="450" y="116" font-size="16">Longest streak (days)</text>
+<rect x="639" y="51" width="194" height="82" rx="10" fill="#302750"/>
+<text x="654" y="89" font-size="32" font-weight="bold" fill="#ffd08f">70</text>
+<text x="654" y="116" font-size="16">Best week (total)</text>
+<g transform="translate(0 82)">
 <text x="29" y="125">Mon</text>
 <text x="29" y="177">Wed</text>
 <text x="29" y="229">Fri</text>
@@ -191,10 +204,37 @@
 <rect x="813" y="108" width="24" height="22" rx="4" fill="#332c52"/>
 <rect x="813" y="134" width="24" height="22" rx="4" fill="#73599a"/>
 <rect x="813" y="160" width="24" height="22" rx="4" fill="#73599a"/>
-<text x="30" y="289">Public contributions</text><text x="584" y="289">Less</text>
+<text x="30" y="289" fill="#fff1d5">Weekly contributions</text><text x="584" y="289">Less</text>
 <rect x="636" y="273" width="21" height="17" rx="3" fill="#332c52"/>
 <rect x="663" y="273" width="21" height="17" rx="3" fill="#73599a"/>
 <rect x="690" y="273" width="21" height="17" rx="3" fill="#b475ae"/>
 <rect x="717" y="273" width="21" height="17" rx="3" fill="#f3918e"/>
 <rect x="744" y="273" width="21" height="17" rx="3" fill="#ffd08f"/>
-<text x="780" y="289">More</text></g></svg>
+<text x="780" y="289">More</text></g>
+<rect x="88" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="117" y="446" width="24" height="3" rx="2" fill="#78d7cc"/>
+<rect x="146" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="175" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="204" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="233" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="262" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="291" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="320" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="349" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="378" y="442" width="24" height="7" rx="2" fill="#78d7cc"/>
+<rect x="407" y="447" width="24" height="2" rx="2" fill="#514265"/>
+<rect x="436" y="447" width="24" height="2" rx="2" fill="#78d7cc"/>
+<rect x="465" y="443" width="24" height="6" rx="2" fill="#78d7cc"/>
+<rect x="494" y="446" width="24" height="3" rx="2" fill="#78d7cc"/>
+<rect x="523" y="446" width="24" height="3" rx="2" fill="#78d7cc"/>
+<rect x="552" y="441" width="24" height="8" rx="2" fill="#78d7cc"/>
+<rect x="581" y="447" width="24" height="2" rx="2" fill="#78d7cc"/>
+<rect x="610" y="444" width="24" height="5" rx="2" fill="#78d7cc"/>
+<rect x="639" y="447" width="24" height="2" rx="2" fill="#78d7cc"/>
+<rect x="668" y="422" width="24" height="27" rx="2" fill="#78d7cc"/>
+<rect x="697" y="437" width="24" height="12" rx="2" fill="#78d7cc"/>
+<rect x="726" y="447" width="24" height="2" rx="2" fill="#78d7cc"/>
+<rect x="755" y="381" width="24" height="68" rx="2" fill="#ffbd91"/>
+<rect x="784" y="431" width="24" height="18" rx="2" fill="#78d7cc"/>
+<rect x="813" y="440" width="24" height="9" rx="2" fill="#78d7cc"/>
+</g></svg>

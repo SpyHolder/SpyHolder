@@ -3,50 +3,41 @@
 <h2 align="center">Hey, I’m Mohd Ikhsan Sadillah 👋</h2>
 
 <p align="center">
-  I build web and mobile apps and train machine learning models.<br>
-  Lately, I’ve been connecting Flutter apps to Python APIs and exploring campus data with RAG.
+  <strong>Freelance Full Stack Developer &amp; DevOps Engineer</strong><br>
+  I study Informatics Engineering at Universitas Maritim Raja Ali Haji.<br>
+  I build web and mobile apps for small businesses and host websites in my home lab.
 </p>
 
 <p align="center">
+  <a href="https://spyholder.my.id/"><img width="125" src="asset/icons/Portfolio.svg" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mohd-ikhsan-sadillah/"><img width="125" src="asset/icons/LinkedIn.svg" alt="LinkedIn"></a>
   <a href="mailto:ikhsansadillah@gmail.com"><img width="125" src="asset/icons/Gmail.svg" alt="Gmail"></a>
   <a href="https://www.instagram.com/_spy_holder_s_/"><img width="125" src="asset/icons/Instagram.svg" alt="Instagram"></a>
   <a href="https://github.com/SpyHolder?tab=repositories"><img width="125" src="asset/icons/GitHub.svg" alt="GitHub"></a>
 </p>
 
-## 🛠️ Tech stack
-
 <p align="center">
-  <strong>Languages</strong><br><br>
-  <img width="43" src="asset/icons/Python.svg" alt="Python"> <img width="43" src="asset/icons/Dart.svg" alt="Dart"> <img width="43" src="asset/icons/PHP.svg" alt="PHP"> <img width="43" src="asset/icons/JavaScript.svg" alt="JavaScript"> <img width="43" src="asset/icons/Java.svg" alt="Java"> <img width="43" src="asset/icons/CSharp.svg" alt="C#">
-</p>
-<p align="center">
-  <strong>Frameworks &amp; libraries</strong><br><br>
-  <img width="43" src="asset/icons/Flutter.svg" alt="Flutter"> <img width="43" src="asset/icons/FastAPI.svg" alt="FastAPI"> <img width="43" src="asset/icons/Laravel.svg" alt="Laravel"> <img width="43" src="asset/icons/React.svg" alt="React"> <img width="43" src="asset/icons/Tailwind.svg" alt="Tailwind CSS"> <img width="43" src="asset/icons/DotNet.svg" alt=".NET">
-</p>
-<p align="center">
-  <strong>Databases &amp; tools</strong><br><br>
-  <img width="43" src="asset/icons/PostgreSQL.svg" alt="PostgreSQL"> <img width="43" src="asset/icons/MySQL.svg" alt="MySQL"> <img width="43" src="asset/icons/Firebase.svg" alt="Firebase"> <img width="43" src="asset/icons/Docker.svg" alt="Docker"> <img width="43" src="asset/icons/Git.svg" alt="Git"> <img width="43" src="asset/icons/Postman.svg" alt="Postman">
+  <img src="asset/icons/Development.svg" width="190" alt="Development — Laravel, React.js, Next.js, Express.js, Python, Bash" title="Laravel, React.js, Next.js, Express.js, Python, Bash">
+  <img src="asset/icons/Infrastructure.svg" width="190" alt="Infrastructure — Proxmox, Docker, Linux, Debian, Ubuntu, Nginx, Cloudflare" title="Proxmox, Docker, Linux, Debian, Ubuntu, Nginx, Cloudflare">
+  <img src="asset/icons/Databases.svg" width="190" alt="Databases — MySQL, PostgreSQL, Firebase" title="MySQL, PostgreSQL, Firebase">
+  <img src="asset/icons/AI.svg" width="190" alt="AI &amp; tools — Retrieval-augmented generation (RAG), Antigravity, Codex" title="Retrieval-augmented generation (RAG), Antigravity, Codex">
 </p>
 
-## 🚀 Recent work
+## 🚀 Projects
 
-### <img width="23" src="asset/icons/Python.svg" alt="Python"> <img width="23" src="asset/icons/FastAPI.svg" alt="FastAPI"> &nbsp; [AquaBPNN](https://github.com/SpyHolder/Project-3-Data-Sains)
-
-A web dashboard for exploring how a neural network classifies water samples. Compare model runs and inspect the results through interactive charts.
-
-### <img width="23" src="asset/icons/Python.svg" alt="Python"> &nbsp; [CTG Classification](https://github.com/SpyHolder/PJBL-Machine-Learning-Kelompok-2)
-
-A team project using multinomial logistic regression to classify fetal health patterns in cardiotocography data.
-
-### <img width="23" src="asset/icons/Flutter.svg" alt="Flutter"> <img width="23" src="asset/icons/FastAPI.svg" alt="FastAPI"> &nbsp; [tanyaUMRAH](https://github.com/SpyHolder/TanyaUmrah) · [Backend API](https://github.com/SpyHolder/BE-TanyaUmrah)
-
-A Flutter chatbot for students at UMRAH. The FastAPI backend retrieves passages from official university documents to answer academic questions.
+| Project &amp; role | What I built |
+| --- | --- |
+| [Pinang Maju Sejahtera](https://pinangmajusejahtera.my.id/)<br>Full Stack Developer | Added inventory and delivery tracking to a distributor’s web and Android POS apps. Staff can now look up outlet addresses in one place. |
+| [Home Lab](https://github.com/SpyHolder/Proxmox-migration)<br>DevOps Engineer | I host public sites on my own Proxmox server and test deployments in a production-like environment before going live. |
+| [Clicked Picked](https://clickedpicked.spyholder.my.id/)<br>Project Manager &amp; Full Stack Developer | Led the photo studio project, built online booking and custom editing requests, and automated WhatsApp updates. |
+| [Manajemen Seruni](https://github.com/SpyHolder/manejemen-seruni-fe)<br>Full Stack Developer | Built a dashboard for tracking coffee carts, inventory, and sales. Operators can review suspicious QRIS payments. |
+| [Tanya Umrah](https://github.com/SpyHolder/TanyaUmrah)<br>Backend Developer | Built a [chatbot API](https://github.com/SpyHolder/BE-TanyaUmrah) that retrieves passages from university documents to answer student questions about campus policies. |
+| [Yayasan Legacy](https://legasyeducationcentre.com/)<br>Backend Developer | Developed the backend for a Batam foundation’s website so prospective donors can explore its work from anywhere. |
 
 ## 📊 GitHub activity
 
-[![Public contribution calendar for the past 26 weeks](asset/activity.svg)](https://github.com/SpyHolder?tab=overview)
+[![26 weeks of contributions, active days, longest streak, best week and weekly totals](asset/activity.svg)](https://github.com/SpyHolder?tab=overview)
 
 <p align="center">☕ &nbsp; Former barista, still a coffee person.</p>
 
-<!-- Logos by tandpfun/skill-icons (MIT). See asset/icons/LICENSE. -->
+<!-- Icons from tandpfun/skill-icons and lobehub/lobe-icons (MIT, see asset/icons/LICENSE and LICENSE-lobehub). Proxmox mark via Simple Icons. -->
