@@ -8,7 +8,7 @@
 <g font-size="21" font-weight="bold" fill="#ffd08f">
 <text x="23" y="36">Ikhsan’s GitHub Stats</text>
 <text x="461" y="36">Most Used Languages</text></g>
-<text x="23" y="60" font-size="14">21 Jun 2026 – 17 Dec 2026</text>
+<text x="23" y="60" font-size="14">21 Jun 2026 – 18 Dec 2026</text>
 <text x="461" y="60" font-size="14">By code size · Public repositories excluding forks</text>
 <path transform="translate(23 79)" d="M2 9H16M6 5H12V13H6Z" fill="none" stroke="#bd96ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
 <text x="52" y="94" fill="#eee7ff">Contributions</text>
@@ -23,7 +23,7 @@
 <text x="52" y="193" fill="#eee7ff">Best week</text>
 <text x="247" y="193" text-anchor="end" font-weight="bold" fill="#77dfcc">70</text>
 <circle cx="342" cy="136" r="51" fill="none" stroke="#393055" stroke-width="8"/>
-<circle cx="342" cy="136" r="51" fill="none" stroke="#77dfcc" stroke-width="8" transform="rotate(-90 342 136)" stroke-dasharray="69.429 320.442"/>
+<circle cx="342" cy="136" r="51" fill="none" stroke="#77dfcc" stroke-width="8" transform="rotate(-90 342 136)" stroke-dasharray="69.046 320.442"/>
 <text x="342" y="136" text-anchor="middle" font-size="25" font-weight="bold" fill="#77dfcc">22%</text>
 <text x="342" y="155" text-anchor="middle" font-size="13">days active</text>
 <rect x="462.00" y="80" width="72.29" height="12" fill="#77dfcc"/>
@@ -240,6 +240,7 @@
 <rect x="813" y="134" width="24" height="22" rx="4" fill="#73599a"/>
 <rect x="813" y="160" width="24" height="22" rx="4" fill="#73599a"/>
 <rect x="813" y="186" width="24" height="22" rx="4" fill="#332c52"/>
+<rect x="813" y="212" width="24" height="22" rx="4" fill="#332c52"/>
 <text x="30" y="289" fill="#fff1d5">Weekly contributions</text><text x="584" y="289">Less</text>
 <rect x="636" y="273" width="21" height="17" rx="3" fill="#332c52"/>
 <rect x="663" y="273" width="21" height="17" rx="3" fill="#73599a"/>
