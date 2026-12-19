@@ -8,14 +8,14 @@
 <g font-size="21" font-weight="bold" fill="#ffd08f">
 <text x="23" y="36">Ikhsan’s GitHub Stats</text>
 <text x="461" y="36">Most Used Languages</text></g>
-<text x="23" y="60" font-size="14">21 Jun 2026 – 18 Dec 2026</text>
+<text x="23" y="60" font-size="14">21 Jun 2026 – 19 Dec 2026</text>
 <text x="461" y="60" font-size="14">By code size · Public repositories excluding forks</text>
 <path transform="translate(23 79)" d="M2 9H16M6 5H12V13H6Z" fill="none" stroke="#bd96ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
 <text x="52" y="94" fill="#eee7ff">Contributions</text>
-<text x="247" y="94" text-anchor="end" font-weight="bold" fill="#77dfcc">183</text>
+<text x="247" y="94" text-anchor="end" font-weight="bold" fill="#77dfcc">185</text>
 <path transform="translate(23 112)" d="M2 4H16V16H2ZM2 8H16M6 2V6M12 2V6" fill="none" stroke="#bd96ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
 <text x="52" y="127" fill="#eee7ff">Active days</text>
-<text x="247" y="127" text-anchor="end" font-weight="bold" fill="#77dfcc">39</text>
+<text x="247" y="127" text-anchor="end" font-weight="bold" fill="#77dfcc">40</text>
 <path transform="translate(23 145)" d="M10 1L3 10H8L7 17L15 7H10Z" fill="none" stroke="#bd96ff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
 <text x="52" y="160" fill="#eee7ff">Longest streak</text>
 <text x="247" y="160" text-anchor="end" font-weight="bold" fill="#77dfcc">5d</text>
@@ -23,33 +23,33 @@
 <text x="52" y="193" fill="#eee7ff">Best week</text>
 <text x="247" y="193" text-anchor="end" font-weight="bold" fill="#77dfcc">70</text>
 <circle cx="342" cy="136" r="51" fill="none" stroke="#393055" stroke-width="8"/>
-<circle cx="342" cy="136" r="51" fill="none" stroke="#77dfcc" stroke-width="8" transform="rotate(-90 342 136)" stroke-dasharray="69.046 320.442"/>
+<circle cx="342" cy="136" r="51" fill="none" stroke="#77dfcc" stroke-width="8" transform="rotate(-90 342 136)" stroke-dasharray="70.427 320.442"/>
 <text x="342" y="136" text-anchor="middle" font-size="25" font-weight="bold" fill="#77dfcc">22%</text>
 <text x="342" y="155" text-anchor="middle" font-size="13">days active</text>
-<rect x="462.00" y="80" width="72.29" height="12" fill="#77dfcc"/>
+<rect x="462.00" y="80" width="116.35" height="12" fill="#77dfcc"/>
 <circle cx="468" cy="121" r="6" fill="#77dfcc"/>
-<text x="481" y="126" font-size="15" fill="#eee7ff">CSS</text>
-<text x="637" y="126" font-size="15" text-anchor="end" fill="#77dfcc">19.3%</text>
-<rect x="534.29" y="80" width="67.36" height="12" fill="#ff997f"/>
+<text x="481" y="126" font-size="15" fill="#eee7ff">Jupyter Notebook</text>
+<text x="637" y="126" font-size="15" text-anchor="end" fill="#77dfcc">31.1%</text>
+<rect x="578.35" y="80" width="49.21" height="12" fill="#ff997f"/>
 <circle cx="468" cy="155" r="6" fill="#ff997f"/>
-<text x="481" y="160" font-size="15" fill="#eee7ff">Blade</text>
-<text x="637" y="160" font-size="15" text-anchor="end" fill="#ff997f">18.0%</text>
-<rect x="601.64" y="80" width="66.64" height="12" fill="#bd96ff"/>
+<text x="481" y="160" font-size="15" fill="#eee7ff">CSS</text>
+<text x="637" y="160" font-size="15" text-anchor="end" fill="#ff997f">13.2%</text>
+<rect x="627.56" y="80" width="45.86" height="12" fill="#bd96ff"/>
 <circle cx="468" cy="189" r="6" fill="#bd96ff"/>
-<text x="481" y="194" font-size="15" fill="#eee7ff">PHP</text>
-<text x="637" y="194" font-size="15" text-anchor="end" fill="#bd96ff">17.8%</text>
-<rect x="668.29" y="80" width="38.19" height="12" fill="#ffd08f"/>
+<text x="481" y="194" font-size="15" fill="#eee7ff">Blade</text>
+<text x="637" y="194" font-size="15" text-anchor="end" fill="#bd96ff">12.3%</text>
+<rect x="673.42" y="80" width="45.37" height="12" fill="#ffd08f"/>
 <circle cx="666" cy="121" r="6" fill="#ffd08f"/>
-<text x="679" y="126" font-size="15" fill="#eee7ff">Python</text>
-<text x="835" y="126" font-size="15" text-anchor="end" fill="#ffd08f">10.2%</text>
-<rect x="706.48" y="80" width="32.97" height="12" fill="#81acff"/>
+<text x="679" y="126" font-size="15" fill="#eee7ff">PHP</text>
+<text x="835" y="126" font-size="15" text-anchor="end" fill="#ffd08f">12.1%</text>
+<rect x="718.79" y="80" width="29.02" height="12" fill="#81acff"/>
 <circle cx="666" cy="155" r="6" fill="#81acff"/>
-<text x="679" y="160" font-size="15" fill="#eee7ff">JavaScript</text>
-<text x="835" y="160" font-size="15" text-anchor="end" fill="#81acff">8.8%</text>
-<rect x="739.45" y="80" width="96.55" height="12" fill="#b6accf"/>
+<text x="679" y="160" font-size="15" fill="#eee7ff">Python</text>
+<text x="835" y="160" font-size="15" text-anchor="end" fill="#81acff">7.8%</text>
+<rect x="747.81" y="80" width="88.19" height="12" fill="#b6accf"/>
 <circle cx="666" cy="189" r="6" fill="#b6accf"/>
 <text x="679" y="194" font-size="15" fill="#eee7ff">Other</text>
-<text x="835" y="194" font-size="15" text-anchor="end" fill="#b6accf">25.8%</text>
+<text x="835" y="194" font-size="15" text-anchor="end" fill="#b6accf">23.6%</text>
 <g transform="translate(0 184)">
 <text x="29" y="125">Mon</text>
 <text x="29" y="177">Wed</text>
@@ -241,6 +241,7 @@
 <rect x="813" y="160" width="24" height="22" rx="4" fill="#73599a"/>
 <rect x="813" y="186" width="24" height="22" rx="4" fill="#332c52"/>
 <rect x="813" y="212" width="24" height="22" rx="4" fill="#332c52"/>
+<rect x="813" y="238" width="24" height="22" rx="4" fill="#73599a"/>
 <text x="30" y="289" fill="#fff1d5">Weekly contributions</text><text x="584" y="289">Less</text>
 <rect x="636" y="273" width="21" height="17" rx="3" fill="#332c52"/>
 <rect x="663" y="273" width="21" height="17" rx="3" fill="#73599a"/>
@@ -273,5 +274,5 @@
 <rect x="726" y="549" width="24" height="2" rx="2" fill="#78d7cc"/>
 <rect x="755" y="483" width="24" height="68" rx="2" fill="#ffbd91"/>
 <rect x="784" y="533" width="24" height="18" rx="2" fill="#78d7cc"/>
-<rect x="813" y="539" width="24" height="12" rx="2" fill="#78d7cc"/>
+<rect x="813" y="537" width="24" height="14" rx="2" fill="#78d7cc"/>
 </g></svg>
