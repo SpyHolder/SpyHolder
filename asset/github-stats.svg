@@ -26,27 +26,27 @@
 <circle cx="342" cy="136" r="51" fill="none" stroke="#77dfcc" stroke-width="8" transform="rotate(-90 342 136)" stroke-dasharray="65.869 320.442"/>
 <text x="342" y="136" text-anchor="middle" font-size="25" font-weight="bold" fill="#77dfcc">21%</text>
 <text x="342" y="155" text-anchor="middle" font-size="13">days active</text>
-<rect x="462.00" y="80" width="145.97" height="12" fill="#77dfcc"/>
+<rect x="462.00" y="80" width="145.71" height="12" fill="#77dfcc"/>
 <circle cx="468" cy="121" r="6" fill="#77dfcc"/>
 <text x="481" y="126" font-size="15" fill="#eee7ff">Jupyter Notebook</text>
 <text x="637" y="126" font-size="15" text-anchor="end" fill="#77dfcc">39.0%</text>
-<rect x="607.97" y="80" width="43.61" height="12" fill="#ff997f"/>
+<rect x="607.71" y="80" width="43.54" height="12" fill="#ff997f"/>
 <circle cx="468" cy="155" r="6" fill="#ff997f"/>
 <text x="481" y="160" font-size="15" fill="#eee7ff">CSS</text>
-<text x="637" y="160" font-size="15" text-anchor="end" fill="#ff997f">11.7%</text>
-<rect x="651.58" y="80" width="40.44" height="12" fill="#bd96ff"/>
+<text x="637" y="160" font-size="15" text-anchor="end" fill="#ff997f">11.6%</text>
+<rect x="651.24" y="80" width="40.37" height="12" fill="#bd96ff"/>
 <circle cx="468" cy="189" r="6" fill="#bd96ff"/>
 <text x="481" y="194" font-size="15" fill="#eee7ff">Blade</text>
 <text x="637" y="194" font-size="15" text-anchor="end" fill="#bd96ff">10.8%</text>
-<rect x="692.03" y="80" width="40.10" height="12" fill="#ffd08f"/>
+<rect x="691.61" y="80" width="40.03" height="12" fill="#ffd08f"/>
 <circle cx="666" cy="121" r="6" fill="#ffd08f"/>
 <text x="679" y="126" font-size="15" fill="#eee7ff">PHP</text>
 <text x="835" y="126" font-size="15" text-anchor="end" fill="#ffd08f">10.7%</text>
-<rect x="732.13" y="80" width="25.72" height="12" fill="#81acff"/>
+<rect x="731.64" y="80" width="26.31" height="12" fill="#81acff"/>
 <circle cx="666" cy="155" r="6" fill="#81acff"/>
 <text x="679" y="160" font-size="15" fill="#eee7ff">Python</text>
-<text x="835" y="160" font-size="15" text-anchor="end" fill="#81acff">6.9%</text>
-<rect x="757.85" y="80" width="78.15" height="12" fill="#b6accf"/>
+<text x="835" y="160" font-size="15" text-anchor="end" fill="#81acff">7.0%</text>
+<rect x="757.95" y="80" width="78.05" height="12" fill="#b6accf"/>
 <circle cx="666" cy="189" r="6" fill="#b6accf"/>
 <text x="679" y="194" font-size="15" fill="#eee7ff">Other</text>
 <text x="835" y="194" font-size="15" text-anchor="end" fill="#b6accf">20.9%</text>
